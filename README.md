@@ -112,7 +112,7 @@ The system has two parts: a **backend notebook** (runs on Kaggle) and a **fronte
 ![Search Candidates tab](Screenshots/22.png)
 
 ### AI Requirement Assistant
-![AI Requirement Assistant tab](Screenshots/33.png)
+![AI Requirement Assistant tab](Screenshots/33.JPG)
 
 ---
 
