@@ -6,12 +6,12 @@
 
 | Field            | Value                                |
 | ---------------- | ------------------------------------ |
-| Full Name        | Hussein Ahmed Hussein Abdelgalil                                     |
-| Project Name     | AI Resume Screening Assistant                                     |
-| GitHub Username  | [huss0123](https://github.com/huss0123)                                     |
+| Full Name        | Hussein Ahmed Hussein Abdelgalil     |
+| Project Name     | [AI Resume Screening Assistant](https://github.com/huss0123/AI-Resume-Screening-Assistant)|
+| GitHub Username  | [huss0123](https://github.com/huss0123)|
 | Challenge Batch  | June–July 2026                       |
 | Training Program | Large Language Models (LLMs) Program |
-| Organization     | [**Edrak for Ai**](https://edrak4ai.com/en)                         |
+| Organization     | [**Edrak for Ai**](https://edrak4ai.com/en)|
 
 ---
 
@@ -81,12 +81,12 @@ The system has two parts: a **backend notebook** (runs on Kaggle) and a **fronte
 
 ### 2. Frontend — `streamlit_app.py` (local)
 
-```bash
-git clone https://github.com/huss0123/<your-repo-name>.git
-cd <your-repo-name>
-pip install -r requirements.txt
-streamlit run streamlit_app.py
-```
+  ```bash
+  git clone https://github.com/huss0123/<your-repo-name>.git
+  cd <your-repo-name>
+  pip install -r requirements.txt
+  streamlit run streamlit_app.py
+  ```
 
 ---
 
@@ -105,7 +105,14 @@ streamlit run streamlit_app.py
 
 # 📸 Demo
 
-*Add screenshots or a short demo GIF/video of the three tabs (Upload, Search, Assistant) here.*
+### Upload Resumes
+![Upload Resumes tab](Screenshots/11.png)
+
+### Search Candidates
+![Search Candidates tab](Screenshots/22.png)
+
+### AI Requirement Assistant
+![AI Requirement Assistant tab](Screenshots/33.png)
 
 ---
 
